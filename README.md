@@ -15,47 +15,26 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi there, I'm Naiemul Islam 👋
+### Hey there! ✌️
 
-### Full Stack Software Engineer | JavaScript • React • Next.js • Node.js • Express • Docker
+I'm [Naiemul Islam](https://your-portfolio-link.com), a full stack software engineer based in Bangladesh.
 
-I am a passionate Full Stack Software Engineer who loves building scalable web applications, writing clean code, and containerizing deployments. I enjoy turning complex problems into simple, beautiful, and intuitive solutions.
+I architect and build scalable web applications from front to back.
 
----
+If an idea pops into my head, chances are I'll code it, containerize it, and ship it.
 
-### 🚀 About Me
+My main tech stack is JavaScript, React, Next.js, Node.js, and Express. My favorite tools are Docker, Git, and VS Code.
 
-- 🔭 **I’m currently working on:** Full-stack web applications using Next.js, Node.js, and Docker.
-- 🌱 **I’m currently learning:** Advanced cloud-native architectures, Kubernetes, and system design.
-- 👯 **I’m looking to collaborate on:** Open-source JavaScript/TypeScript projects, full-stack web apps, and developer tools.
-- 🤔 **I’m looking for help with:** Scaling microservices and optimizing CI/CD pipelines.
-- 💬 **Ask me about:** JavaScript, React, Next.js, Node.js, Express, REST APIs, and Docker.
-- 📫 **How to reach me:** [your.email@example.com](mailto:your.email@example.com) | [LinkedIn](https://linkedin.com) | [Portfolio](https://your-portfolio-link.com)
-- 😄 **Pronouns:** He/Him
-- ⚡ **Fun fact:** I turn caffeine into production-ready code and love debugging at 2 AM!
+I've got a bunch of pinned projects, but my favorite is [Your Favorite Project Name](https://github.com).
 
----
+I'm currently diving deeper into system design and cloud-native architectures—and I'm always open to collaborating on cool open-source projects!
 
-### 🛠️ Tech Stack & Tools
+If you want to connect or ask me about web development, [reach out to me here](www.linkedin.com/in/inaiem)!
 
-**Frontend:**
-![JavaScript](https://shields.io)
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+**Fun Facts:**
 
-**Backend:**
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
+* **Pronouns:** He/Him
+* I turn caffeine into production-ready code
+* I love debugging late at night
+* **Hobbies:** coding, tech, building things
 
-**DevOps & Tools:**
-![Docker](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-
----
-
-### 📊 GitHub Stats
-
-![Naiemul's GitHub Stats](https://vercel.app)
