@@ -15,26 +15,26 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### Hey there! ✌️
 
-I'm [Naiemul Islam](https://your-portfolio-link.com), a full stack software engineer based in Bangladesh.
+I'm [Naiemul Islam](https://linkedin.com), a full stack software engineer based in Bangladesh.
 
-I architect and build scalable web applications from front to back.
+I build fast, reliable, and scalable web applications from the ground up.
 
-If an idea pops into my head, chances are I'll code it, containerize it, and ship it.
+When I spot a problem worth solving, I enjoy turning it into clean, working software and deploying it to production.
 
-My main tech stack is JavaScript, React, Next.js, Node.js, and Express. My favorite tools are Docker, Git, and VS Code.
+My core tech stack is JavaScript, React, Next.js, Node.js, and Express. My go-to tools are Docker, Git, and Linux.
 
-I've got a bunch of pinned projects, but my favorite is [Your Favorite Project Name](https://github.com).
+I've worked on several projects, and you can check out my favorite one at [FoodHub](https://github.com/Programming-Hero-Level-2/assignment-4_fh-frontend)—a multi-vendor food ordering platform with customer, vendor, and admin workflows.
 
-I'm currently diving deeper into system design and cloud-native architectures—and I'm always open to collaborating on cool open-source projects!
+Right now, I'm focused on sharpening my system design skills and exploring cloud infrastructure—always open to collaborating on practical full-stack or open-source projects.
 
-If you want to connect or ask me about web development, [reach out to me here](www.linkedin.com/in/inaiem)!
+If you'd like to talk tech, collaborate, or just say hi, [connect with me on LinkedIn](https://linkedin.com)!
 
 **Fun Facts:**
 
-* **Pronouns:** He/Him
-* I turn caffeine into production-ready code
-* I love debugging late at night
-* **Hobbies:** coding, tech, building things
+* A strong cup of tea or coffee is mandatory before writing any code
+* I genuinely enjoy tracking down tricky bugs and optimizing slow APIs
+* Always tinkering with new developer tools and terminal setups
+* **Hobbies:** coding, tech, reading, building side projects
+
 
