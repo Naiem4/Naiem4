@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi there, I'm Naiemul Islam 👋
+
+### Full Stack Software Engineer | TypeScript • React.js • Next.js • Node.js • Express • Docker
+
+I am a passionate Full Stack Software Engineer who loves building scalable web applications, writing clean code, and containerizing deployments. I enjoy turning complex problems into simple, beautiful, and intuitive solutions.
+
+---
 
 <!--
 **Naiem4/Naiem4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
